@@ -78,7 +78,7 @@ Desenvolver uma plataforma centralizada para facilitar o controle e o gerenciame
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/WeslleyVaz/escola_prototipo.git
+git clone https://github.com/pietro310773-hue/Pietro---senai.git
 ```
 
 ### 2. Acessar a pasta
@@ -204,13 +204,13 @@ O controle de acesso é realizado por meio de autenticação e middlewares desen
 
 ## 📄 Documentação do projeto
 
-- 💻 **Repositório GitHub:** [https://github.com/WeslleyVaz/escola_prototipo](https://github.com/WeslleyVaz/escola_prototipo)
+- 💻 **Repositório GitHub:** [https://github.com/pietro310773-hue/Pietro---senai.gih](https://github.com/pietro310773-hue/Pietro---senai.git)
 - 🎨 **Protótipo Figma:** [https://www.figma.com/design/qX3rTrhzFYRPYP27jifT37/prototipo?node-id=0-1&t=8TP6hCnyPuFWZfsA-1]
 - 📋 **Gerenciamento Trello:** [https://trello.com/b/ROOnz7fb/trello-123](https://trello.com/b/ROOnz7fb/trello-123)
 - 🔌 **Documentação da API:** [https://documenter.getpostman.com/view/58957242/2sBYHSyLik]
 
 ## 👨‍💻 Desenvolvedor
 
-**Weslley Diogo de Oliveira Vaz**
+**Pietro oliveira alves**
 
 Projeto acadêmico desenvolvido no SENAI — Tatuí/SP, 2026.
